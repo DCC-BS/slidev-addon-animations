@@ -32,7 +32,7 @@
     },
     "devDependencies": {
         "@biomejs/biome": "2.0.6",
-        "@slidev/cli": "^51.8.2",
+        "@slidev/cli": "^53.5.2",
         "@vitest/coverage-v8": "^3.2.4",
         "@vitest/ui": "^3.2.4",
         "@vue/test-utils": "^2.4.6",
